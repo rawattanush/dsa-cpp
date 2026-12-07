@@ -1,3 +1,30 @@
 # DSA in C++: proof of work
 
-My solutions to a 284-problem practice sheet, committed automatically when LeetCode accepts them.
+**Solved 1 / 284** (Easy 0 · Medium 1 · Hard 0). Updated 2026-12-07.
+
+Every `.cpp` file here is my own solution, committed automatically when LeetCode accepted it.
+
+| Section | Solved |
+|---|---|
+| Basics & Math | 0/12 |
+| Arrays | 0/30 |
+| Hashing & Strings | 0/18 |
+| Binary Search | 0/20 |
+| Recursion & Backtracking | 0/16 |
+| Linked List | 0/22 |
+| Bit Manipulation | 0/10 |
+| Sliding Window & Two Pointers | 0/14 |
+| Stack & Queue | 0/17 |
+| Greedy | 0/10 |
+| Binary Trees | 0/24 |
+| Binary Search Trees | 0/10 |
+| Heaps | 0/10 |
+| Graphs | 0/28 |
+| Dynamic Programming | 1/38 |
+| Tries | 0/5 |
+
+## Solved problems (newest first)
+
+| # | Problem | Difficulty | Solved on | My code |
+|---|---|---|---|---|
+| P259 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium |  | solved on LeetCode |
