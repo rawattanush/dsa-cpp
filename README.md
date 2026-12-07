@@ -1,12 +1,12 @@
 # DSA in C++: proof of work
 
-**Solved 1 / 284** (Easy 0 · Medium 1 · Hard 0). Updated 2026-12-07.
+**Solved 2 / 284** (Easy 1 · Medium 1 · Hard 0). Updated 2026-12-07.
 
 Every `.cpp` file here is my own solution, committed automatically when LeetCode accepted it.
 
 | Section | Solved |
 |---|---|
-| Basics & Math | 0/12 |
+| Basics & Math | 1/12 |
 | Arrays | 0/30 |
 | Hashing & Strings | 0/18 |
 | Binary Search | 0/20 |
@@ -28,3 +28,4 @@ Every `.cpp` file here is my own solution, committed automatically when LeetCode
 | # | Problem | Difficulty | Solved on | My code |
 |---|---|---|---|---|
 | P259 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium | 2026-10-12 | solved on LeetCode |
+| P001 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Easy |  | solved on LeetCode |
