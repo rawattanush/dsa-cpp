@@ -29,6 +29,6 @@ Every `.cpp` file here is my own solution, committed automatically when LeetCode
 |---|---|---|---|---|
 | P002 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | 2026-12-08 | solved on LeetCode |
 | P003 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | 2026-12-08 | solved on LeetCode |
+| P004 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | 2026-12-08 | solved on LeetCode |
 | P001 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Easy | 2026-12-07 | solved on LeetCode |
 | P259 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium | 2026-10-12 | solved on LeetCode |
-| P004 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy |  | solved on LeetCode |
