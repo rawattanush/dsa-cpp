@@ -27,4 +27,4 @@ Every `.cpp` file here is my own solution, committed automatically when LeetCode
 
 | # | Problem | Difficulty | Solved on | My code |
 |---|---|---|---|---|
-| P259 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium |  | solved on LeetCode |
+| P259 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium | 2026-10-12 | solved on LeetCode |
